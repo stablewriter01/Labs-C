@@ -378,7 +378,7 @@ int Array_116()
         printf("%d ", b[i]);
     }
 
-    // Выводим массив C (значения)
+    
     printf("\nArray C (values):  ");
     for (int i = 0; i < cnt; i++)
     {
